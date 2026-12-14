@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<style>
+
+    body{
+        overflow-x: hidden;
+    }
+    .text-row{
+        writing-mode:vertical-rl;
+    }
+</style>
+<body>
+<div class="navbar navbar-expand-lg navbar-light p-1 overflow-hidden" style="background: linear-gradient( 120deg,  #00C6FF 0%, #0047FF 25%, #1600A8 50%, #8500D8 75%, #FF00C8 100%);">
+    <div class="container-fluid">
+        <a href="index.html" class=""><img src="logo.jpeg" class="img-fluid text-center justify-content-center ms-auto" style="height:100px;width: 180px;border-radius: 20px;" alt="view image"></a>
+        <div class="input-group mb-3 w-50">
+            <input type="text" class="form-control" placeholder="Recipient's username" aria-label="Recipient's username" aria-describedby="basic-addon2">
+            <span class="input-group-text bg-warning" id="basic-addon2">🔍︎</span>
+        </div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center flex-grow-0 rfw-bold fs-4" id="navbarNav">
+            <ul class="navbar-nav me-5">
+                <a href="" class="btn bg-light d-flex align-items-center">LOGIN/SIGNUP</a>
+                <button type="button" class="btn position-relative fs-3">🛒
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">
+                        0
+                        <span class="visually-hidden">unread messages</span>
+                    </span>
+                </button>
+            </ul>
+        </div>
+       
+    </div>
+</div>
+<div class="navbar navbar-expand-lg navbar-dark p-1 overflow-hidden bg-gradient bg-dark"> 
+    <div class="container-fluid text-start">
+        <div class="collapse navbar-collapse  justify-content-center fw-bold fs-4" id="navbarNav">
+            <ul class="navbar-nav gap-2">
+                <li class="nav-item dropdown" >
+                    <a class="nav-link active " href="TV.html">TV</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Mobiles</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="#">Apple</a></li>
+                        <li><a class="dropdown-item" href="#">Realme</a></li>
+                        <li><a class="dropdown-item" href="#">Vivo</a></li>
+                    </ul>
+                </li>
+                 <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-light" href="TV.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Audio</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="#">Televisions</a></li>
+                        <li><a class="dropdown-item" href="#">Audio Systems</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="">Refridgerator</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Home Appliances</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="#">Air Coolers</a></li>
+                        <li><a class="dropdown-item" href="#">Fan</a></li>
+                        <li><a class="dropdown-item" href="#">Water Heater</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="">Washers</a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link active" href="">AC</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="">Darling Solar</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="">Our Locations</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="blog.html">Blog</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<div class="text-start p-5">
+    <h1 class="">Home > TV</h1>
+</div>
+<div class="container-fluid">
+    <div class="row justify-content-center">
+        <div class="col-md-3">
+            <div class="d-flex gap-5 justify-content-center align-items-center">
+                <h1 class="text-warning m-1">Filters</h1>
+                <li class="dropdown mt-3 list-unstyled">
+                    <a class="dropdown-toggle fs-2 text-decoration-none" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Availability</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                In Stock(83)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                Out Stock(0)
+                            </label>
+                        </div>
+                    </ul>
+                </li>
+                <li class="dropdown mt-3 list-unstyled">
+                    <a class="dropdown-toggle fs-2  text-decoration-none" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Product Type</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                Smart tv(91)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                LED Tv(23)
+                            </label>
+                        </div>
+                    </ul>
+                </li>
+                <li class="dropdown mt-3 list-unstyled">
+                    <a class="dropdown-toggle fs-2 text-decoration-none" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Brand</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                LG(23)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                Haier(37)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                Samsung(75)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                Sony(32)
+                            </label>
+                        </div> 
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                Realme(30)
+                            </label>
+                        </div>
+                    </ul>
+                </li>
+                <li class="dropdown mt-3 list-unstyled">
+                    <a class="dropdown-toggle fs-2 text-decoration-none" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Screen Type</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                LED(34)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                QLED(73)
+                            </label>
+                        </div>
+                    </ul>
+                </li>
+                <li class="dropdown mt-3 list-unstyled">
+                    <a class="dropdown-toggle fs-2 text-decoration-none" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Screen Size</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                32 Inch(5)
+                            </label>
+                        </div>
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" value="" id="flexCheckDisabled">
+                            <label class="form-check-label" for="flexCheckDisabled">
+                                65 Inch(54)
+                            </label>
+                        </div>
+                    </ul>
+                </li>    
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container-fluid">
+    <div class="row justify-content-center gap-3">
+       <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img26.avif" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">SONY</h1>
+                <h5 class="text-primary mt-3 lh-lg">Sony BRAVIA 4K Ultra HD Smart TV</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 54,500</h3>
+                    <h5 class="text-secondary">Rs. 89,990</h5>
+                </div>  
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>  
+            </div>
+        </div>
+        <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img27.avif" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">HAIER</h1>
+                <h5 class="text-primary mt-3 lh-lg">Haier M80F 215 cm (85 inch) 2 Star 4K Ultra Smart Google TV</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 141,500</h3>
+                    <h5 class="text-secondary">Rs. 162,990</h5>
+                </div>  
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>  
+            </div>
+        </div>
+        <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img28.avif" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">LG</h1>
+                <h5 class="text-primary mt-3 lh-lg">LG (164cm) 65 inches Nano 4K Ultra HD Smart LED TV 2026</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 72,500</h3>
+                    <h5 class="text-secondary">Rs. 74,990</h5>
+                </div>  
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>  
+            </div>
+        </div>
+    </div>
+     <div class="row justify-content-center gap-3 mt-5">
+       <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img29.avif" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">SAMSUNG</h1>
+                <h5 class="text-primary mt-3 lh-lg">Samsung 55 Inches 4K Micro RGB Vision AI Smart TV</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 136,500</h3>
+                    <h5 class="text-secondary">Rs. 145,990</h5>
+                </div>  
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>  
+            </div>
+        </div>
+        <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img30.avif" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">HAIER</h1>
+                <h5 class="text-primary mt-3 lh-lg">Haier 55 Inch 4K Ultra HD Mini LED Smart TV</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 62,500</h3>
+                    <h5 class="text-secondary">Rs. 65,990</h5>
+                </div> 
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>   
+            </div>
+        </div>
+        <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img24.jpg" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">LLOYD</h1>
+                <h5 class="text-primary mt-3 lh-lg">Lloyd 109cm (43 Inches) WCG QLED   4K Ultra HD Smart TV</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 34,500</h3>
+                    <h5 class="text-secondary">Rs. 39,990</h5>
+                </div>  
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>  
+            </div>
+        </div>
+    </div>
+     <div class="row justify-content-center gap-3 mt-5">
+       <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img23.jpg" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">SONY</h1>
+                <h5 class="text-primary mt-3 lh-lg">Sony BRAVIA 4K Ultra HD Smart TV</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 54,500</h3>
+                    <h5 class="text-secondary">Rs. 89,990</h5>
+                </div>  
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>  
+            </div>
+        </div>
+        <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img3.jpg" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">LG</h1>
+                <h5 class="text-primary mt-3 lh-lg">LG 81.28 cm (32 inch) HD WebOS AI Smart LED TV Black</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 20,500</h3>
+                    <h5 class="text-secondary">Rs. 24,990</h5>
+                </div>  
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>  
+            </div>
+        </div>
+        <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img34.avif" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">SAMSUNG</h1>
+                <h5 class="text-primary mt-3 lh-lg">Samsung 55 inches Neo QLED 4K Samsung Smart TV </h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 80,500</h3>
+                    <h5 class="text-secondary">Rs. 89,990</h5>
+                </div>  
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>  
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container-fluid mt-5" style="color: white;background-color: black;">
+    <div class="row">
+        <div class="col-md-3 mt-3">
+            <h1 class="text-start text-primary mb-3 fw-bold">ABOUT THE SHOP</h1>
+            <div class="d-flex justify-content-center">
+                <div class="text-start">
+                    <h4 class="lh-lg">Auravision Retail Pvt.Ltd.is one of the top retail brands,with 153+ Retail Outlets in Tamil nadu & Pondicherry.</h4>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mt-3">
+            <h2 class="text-primary text-center mb-3 fw-bold">INFORMATIOM</h2>
+            <div class="d-flex justify-content-center">
+                <ul class="text-start fs-5 fw-bold list-unstyled">
+                    <li class="footer-items"><a class="nav-link text-light" href="#">About Us</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">Conatact Us</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">Privacy Policy</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">Shipping Policy</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+           
+        </div>
+        <div class="col-md-3 mt-3">
+            <h2 class="text-primary text-center fw-bold mb-3">NEWSLETTER</h2>
+            <div class="d-flex justify-content-center">
+                <div class="text-start">
+                    <h5 class="mb-3">Be first to know our offers</h5>
+                    <input type="text" class="mt-3 text-center border-2 border-dark " style="height: 50px;" placeholder="Your email">
+                    <a href="" class="btn btn-info mt-3 p-3 w-50">Subscribe</a>   
+                </div>
+            </div>
+                      
+        </div>
+         <div class="col-md-3 mt-3">
+            <h2 class="text-primary text-center fw-bold">FOR ENQUIRY</h2>
+            <div class="d-flex justify-content-center">
+                <ul class="text-start  fw-bold list-unstyled mt-4">
+                    <li class="footer-items"><a class="nav-link text-light text-decoration-underline" href="#"><span class="text-danger">Whatsapp us@</span>💬 9245151112</a></li>
+                    <li class="footer-items"><a class="nav-link text-light text-decoration-underline" href="#">📱 9445245842</a></li>
+                    <li class="footer-items"><a class="nav-link text-light text-decoration-underline" href="#">📸 support@auravision.com</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">🗓️ Monday - Sunday:10.00 AM - 6.00 PM</a></li>
+                </ul>
+            </div>
+        </div> 
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+<style>
+
+    body{
+        overflow-x: hidden;
+    }
+    .text-row{
+        writing-mode:vertical-rl;
+    }
+</style>
+<body>
+<div class="navbar navbar-expand-lg navbar-light p-1 overflow-hidden" style="background: linear-gradient( 120deg,  #00C6FF 0%, #0047FF 25%, #1600A8 50%, #8500D8 75%, #FF00C8 100%);">
+    <div class="container-fluid">
+        <a href="index.html" class=""><img src="logo.jpeg" class="img-fluid text-center justify-content-center ms-auto" style="height:100px;width: 180px;border-radius: 20px;" alt="view image"></a>
+        <div class="input-group mb-3 w-50">
+            <input type="text" class="form-control" placeholder="Recipient's username" aria-label="Recipient's username" aria-describedby="basic-addon2">
+            <span class="input-group-text bg-warning" id="basic-addon2">🔍︎</span>
+        </div>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-center flex-grow-0 rfw-bold fs-4" id="navbarNav">
+            <ul class="navbar-nav me-5">
+                <a href="" class="btn bg-light d-flex align-items-center">LOGIN/SIGNUP</a>
+                <button type="button" class="btn position-relative fs-3">🛒
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-warning">
+                        0
+                        <span class="visually-hidden">unread messages</span>
+                    </span>
+                </button>
+            </ul>
+        </div>
+       
+    </div>
+</div>
+<div class="navbar navbar-expand-lg navbar-dark p-1 overflow-hidden bg-gradient bg-dark"> 
+    <div class="container-fluid text-start">
+        <div class="collapse navbar-collapse  justify-content-center fw-bold fs-4" id="navbarNav">
+            <ul class="navbar-nav gap-2">
+                <li class="nav-item dropdown" >
+                    <a class="nav-link active " href="TV.html">TV</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Mobiles</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="#">Apple</a></li>
+                        <li><a class="dropdown-item" href="#">Realme</a></li>
+                        <li><a class="dropdown-item" href="#">Vivo</a></li>
+                    </ul>
+                </li>
+                 <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-light" href="TV.html" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Audio</a>
+                    <ul class="dropdown-menu bg-dark" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="#">Televisions</a></li>
+                        <li><a class="dropdown-item" href="#">Audio Systems</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="">Refridgerator</a>
+                </li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle text-light" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="true">Home Appliances</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="#">Air Coolers</a></li>
+                        <li><a class="dropdown-item" href="#">Fan</a></li>
+                        <li><a class="dropdown-item" href="#">Water Heater</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="">Washers</a>
+                </li>
+                 <li class="nav-item">
+                    <a class="nav-link active" href="">AC</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="">Darling Solar</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="">Our Locations</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link active" href="blog.html">Blog</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+<div id="carouselExampleCaptions" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="img1.jpg" class="d-block w-100" alt="image" style="height:600px;">
+            <div class="carousel-caption d-none d-md-block">
+                <h5 class="" style="font-size: 50px;color: orangered;" ><span class="fw-bold" style="color: darkmagenta;font-size: 50px;"> AURAVSION </span> HOME ENTERTAINMENT</h5>
+                <p class="fs-5 fw-bold" style="color:rgb(191, 12, 48)">Upgrade to razor-sharp 4K OLED and Mini-LED TVs with cinematic Dolby Vision and room-filling sound.</p>
+                <a href="" class="btn btn-success">BOOK A LIVE DEMO</a>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="img2.jpg" class="d-block w-100" alt="image" style="height:600px;">
+            <div class="carousel-caption d-none d-md-block">
+                <h5 class="fw-bold" style="color:chartreuse;font-size: 50px;">LIMITED-TIME UPGRADE FEST</h5>
+                <p class="fw-bold fs-5" style="color: crimson;"> Get instant bank cashbacks, top value for your old television, and extended warranty protection on leading global brands.</p>
+                <a href="" class="btn btn-success">BROWSE UNDER ₹40,000</a>
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="img3.jpg" class="d-block w-100" alt="image" style="height:600px;">
+            <div class="carousel-caption d-none d-md-block">
+                <h5 class="fw-bold" style="color:chartreuse;font-size: 50px;">ULTRA BRIGHT.EXPLORE GAMING TVs.</h5>
+                <p class="fw-bold fs-5" style="color:orangered"> From lag-free console gaming to hands-free Google TV streaming, find the exact screen size for every room.</p>
+                <a href="" class="btn btn-success">EXPLORE GAMING TVs</a>
+            </div>
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div>
+<div class="container-fluid mt-5 mb-5">
+    <div class="row justify-content-center gap-3">
+        <div class="col-md-2">
+            <div class="d-flex justify-content-center">
+                <div class="text-center">
+                    <img src="img4.jpg" class="rounded-circle" style="width:250px;height:250px;" alt="image">
+                    <h3 class="text-primary mt-3">MOBILES</h1>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-2">
+            <div class="d-flex justify-content-center">
+                <div class="text-center">
+                    <img src="img5.jpg" class="rounded-circle" style="width:250px;height:250px;" alt="image">
+                    <h3 class="text-primary mt-3">AC</h1>
+                </div>
+            </div>
+        </div>
+          <div class="col-md-2">
+            <div class="d-flex justify-content-center">
+                <div class="text-center">
+                    <img src="img3.jpg" class="rounded-circle" style="width:250px;height:250px;" alt="image">
+                    <h3 class="text-primary mt-3">TELEVISION</h1>
+                </div>
+            </div>
+        </div>
+         <div class="col-md-2">
+            <div class="d-flex justify-content-center">
+                <div class="text-center">
+                    <img src="img7.jpg" class="rounded-circle" style="width:250px;height:250px;" alt="image">
+                    <h3 class="text-primary mt-3">FRIDGE</h1>
+                </div>
+            </div>
+        </div>
+          <div class="col-md-2">
+            <div class="d-flex justify-content-center">
+                <div class="text-center">
+                    <img src="img8.jpg" class="rounded-circle" style="width:250px;height:250px;" alt="image">
+                    <h3 class="text-primary mt-3">WASHING MACHINE</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container-fluid overflow-hidden">
+    <div class="row justify-content-center">
+        <div class="col-md-3">
+            <div class="">
+                <video controls class="w-100"  autoplay muted>
+                    <source src="video.mp4" class="" type="video/mp4">
+                    <source src="video.mp4" type="video/ogg">
+                         Your browser does not support the video tag.
+                </video>
+            </div>
+        </div> 
+        <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <img src="img23.jpg" class="img-fluid w-100" style="height: 180px;" alt="image">
+            <div class="text-start">
+                <h1 class="text-muted text-center mt-3">SONY</h1>
+                <h5 class="text-primary mt-3 lh-lg">Sony BRAVIA 4K Ultra HD Smart TV</h5>
+                <div class="d-flex align-items-center gap-2">
+                    <h2 class="text-danger">Rs. 54,500</h3>
+                    <h5 class="text-secondary">Rs. 89,990</h5>
+                </div>
+                <div class="text-center d-flex justify-content-center">
+                    <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                </div>        
+            </div>
+        </div>
+         <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <div class="d-flex">
+                <div class="text-start">
+                    <img src="img24.jpg" class="img-fluid w-100" style="height: 180px;" alt="image">
+                    <div class="text-start">
+                        <h1 class="text-muted mt-3 text-center">SAMSUNG</h1>
+                        <h5 class="text-primary mt-3 lh-lg">Samsung ULTRA | UHD | AI SMART</h5>
+                        <div class="d-flex align-items-center gap-2">
+                            <h2 class="text-danger">Rs. 54,500</h3>
+                            <h5 class="text-secondary">Rs. 89,990</h5>
+                        </div>
+                        <div class="text-center">
+                            <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+         <div class="col-md-3 p-5 mt-5 shadow-sm">
+            <div class="d-flex">
+                <div class="text-start">
+                    <img src="img25.jpg" class="img-fluid w-100" style="height: 180px;" alt="image">
+                    <div class="text-start">
+                        <h1 class="text-muted text-center mt-3">LG</h1>
+                        <h5 class="text-primary lh-lg mt-3">LG WEBOS | HDR | DOLBY ATOMS</h5>
+                        <div class="d-flex align-items-center">
+                            <h2 class="text-danger">Rs. 54,500</h3>
+                            <h5 class="text-secondary">Rs. 89,990</h5>
+                        </div>
+                        <div class="text-center">
+                            <a href="" class="btn btn-outline-warning">ADD TO CART</a>
+                        </div>
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="container-fluid bg-light mt-5">
+    <div class="row justify-content-center ">
+        <h1 class="text-center text-warning mb-5 mt-3 fw-bold">Brands Available</h1>
+        <div class="col-md-2">
+            <img src="img9.jpg" class="img-thumbnail w-100 h-75 shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2">
+            <img src="img10.jpg" class="img-thumbnail w-100 h-75 shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2">
+            <img src="img11.jpg" class="img-thumbnail h-75 w-100  shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2">
+            <img src="img14.jpg" class="img-thumbnail w-100 h-75  shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2"> 
+            <img src="img15.jpg" class="img-thumbnail w-100 h-75  shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2"> 
+            <img src="img16.jpg" class="img-thumbnail w-100 h-75  shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2"> 
+            <img src="img17.jpg" class="img-thumbnail w-100 h-50  shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2"> 
+            <img src="img18.jpg" class="img-thumbnail w-100 h-50  shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2"> 
+            <img src="img19.jpg" class="img-thumbnail w-100 h-50  shadow border-2 border-secondary border" alt="image">
+        </div>
+        <div class="col-md-2"> 
+            <img src="img20.jpg" class="img-thumbnail w-100 h-50  shadow border-2 border-secondary border" alt="image">
+        </div>
+         <div class="col-md-2"> 
+            <img src="img21.jpg" class="img-thumbnail w-100 h-50  shadow border-2 border-secondary border" alt="image">
+        </div>
+           <div class="col-md-2"> 
+            <img src="img22.jpg" class="img-thumbnail w-100 h-50  border-2 border-secondary border" alt="image">
+        </div>
+    </div>
+</div>
+<div class="container-fluid" style="color: white;background-color: black;">
+    <div class="row">
+        <div class="col-md-3 mt-3">
+            <h1 class="text-start text-primary mb-3 fw-bold">ABOUT THE SHOP</h1>
+            <div class="d-flex justify-content-center">
+                <div class="text-start">
+                    <h4 class="lh-lg">Auravision Retail Pvt.Ltd.is one of the top retail brands,with 153+ Retail Outlets in Tamil nadu & Pondicherry.</h4>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3 mt-3">
+            <h2 class="text-primary text-center mb-3 fw-bold">INFORMATIOM</h2>
+            <div class="d-flex justify-content-center">
+                <ul class="text-start fs-5 fw-bold list-unstyled">
+                    <li class="footer-items"><a class="nav-link text-light" href="#">About Us</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">Conatact Us</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">Privacy Policy</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">Shipping Policy</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">Terms & Conditions</a></li>
+                </ul>
+            </div>
+           
+        </div>
+        <div class="col-md-3 mt-3">
+            <h2 class="text-primary text-center fw-bold mb-3">NEWSLETTER</h2>
+            <div class="d-flex justify-content-center">
+                <div class="text-start">
+                    <h5 class="mb-3">Be first to know our offers</h5>
+                    <input type="text" class="mt-3 text-center border-2 border-dark " style="height: 50px;" placeholder="Your email">
+                    <a href="" class="btn btn-info mt-3 p-3 w-50">Subscribe</a>   
+                </div>
+            </div>
+                      
+        </div>
+         <div class="col-md-3 mt-3">
+            <h2 class="text-primary text-center fw-bold">FOR ENQUIRY</h2>
+            <div class="d-flex justify-content-center">
+                <ul class="text-start  fw-bold list-unstyled mt-4">
+                    <li class="footer-items"><a class="nav-link text-light text-decoration-underline" href="#"><span class="text-danger">Whatsapp us@</span>💬 9245151112</a></li>
+                    <li class="footer-items"><a class="nav-link text-light text-decoration-underline" href="#">📱 9445245842</a></li>
+                    <li class="footer-items"><a class="nav-link text-light text-decoration-underline" href="#">📸 support@auravision.com</a></li>
+                    <li class="footer-items"><a class="nav-link text-light" href="#">🗓️ Monday - Sunday:10.00 AM - 6.00 PM</a></li>
+                </ul>
+            </div>
+        </div> 
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
